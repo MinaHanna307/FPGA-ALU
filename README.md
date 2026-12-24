@@ -4,7 +4,7 @@ A structural and RTL Verilog HDL implementation of a **4-bit signed Arithmetic L
 
 ## Team Members
 
-- **Adnan Abdulkareem Hussein El-Sherif** — Buffer, Operation MUX
+- **Adnan Abdulkareem Hussein El-Sherif** — Buffer, Operation MUX [adnan-abdulkareem](https://github.com/adnan-abdulkareem)
 - **Ali Mohamed Ali Othman** — Multiplying [aliosman262007-collab](https://github.com/aliosman262007-collab)
 - **Mina Hanna Shehata** — Addition, Subtraction, Seven Segments [Mina Hanna](https://github.com/MinaHanna307)
 - **Mina Ashraf Fahmy** — ALU [minaashraf-1010](https://github.com/minaashraf-1010)
